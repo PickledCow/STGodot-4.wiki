@@ -33,21 +33,17 @@ Value for bullet transform functions to tell the BulletsInterface to not modify 
 ### [`Array`](https://docs.godotengine.org/en/stable/classes/class_array.html) <tt>collect_and_magnet(item_kit: [BasicItemKit](https://github.com/PickledCow/STGodot-4/wiki/BasicItemKit), target_node: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), position: [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html), collection_radius: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), magnet_radius: [float](https://docs.godotengine.org/en/stable/classes/class_float.html))</tt>
 Marks items within the collection_radius as collected and marks items within the magnet_radius as "magnetised" to the given target node.
 
-
 The list of the two are returned in an [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) in the structure `[ [List of collected items], [List of magnetised items] ]`
-
 
 Magnetised bullets move directly towards the target node each tick.
 ---
 ### [`Array`](https://docs.godotengine.org/en/stable/classes/class_array.html) <tt>collide_and_graze(bullet_kit: [BasicBulletKit](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit), position: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), hitbox_radius: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), graze_radius: [float](https://docs.godotengine.org/en/stable/classes/class_float.html))</tt>
 Marks bullets within the hitbox_radius as collided and marks bullets within the graze_radius as grazed.
 
-
 The list of the two are returned in an Array in the structure `[ [List of collided bullets], [List of grazed bullets] ]`
 ---
 ### [`PackedInt64Array`](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html) <tt>create_item(item_kit: [BasicItemKit](https://github.com/PickledCow/STGodot-4/wiki/BasicItemKit), position: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), speed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), angle: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), spin: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), item_data: [PackedFloat64Array](https://docs.godotengine.org/en/stable/classes/class_packedfloat64array.html))</tt>
 Creates an item according to the provided specifications.
-
 
 Only accepts [BasicItemKits](https://github.com/PickledCow/STGodot-4/wiki/BasicItemKit).
 ---
@@ -57,18 +53,14 @@ Creates a particle according to the provided specifications.
 ### [`PackedInt64Array`](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html) <tt>create_shot_a1(bullet_kit: [BasicBulletKit](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit), position: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), speed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), angle: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), bullet_data: [PackedFloat64Array](https://docs.godotengine.org/en/stable/classes/class_packedfloat64array.html), fade: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html))</tt>
 Creates a bullet according to the provided specifications.
 
-
 `A1` type bullets are the most basic with barebones functionality. Automatically converts to higher types if properties of those types are set.
-
 
 Only accepts [BasicBulletKits](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit).
 ---
 ### [`PackedInt64Array`](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html) <tt>create_shot_a2(bullet_kit: [BasicBulletKit](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit), position: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), speed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), angle: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), accel: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), max_speed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html), bullet_data: [PackedFloat64Array](https://docs.godotengine.org/en/stable/classes/class_packedfloat64array.html), fade: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html))</tt>
 Creates a bullet according to the provided specifications.
 
-
 `A2` type bullets add onto `A1` type bullets some additional common functionality. Automatically converts to higher types if properties of those types are set.
-
 
 Only accepts [BasicBulletKits](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit).
 ---
@@ -78,18 +70,15 @@ Returns the current active BulletsEnvironment Node.
 ### [`float`](https://docs.godotengine.org/en/stable/classes/class_float.html) <tt>get_damage(id: [PackedInt64Array](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html))</tt>
 Returns the `damage` property of the bullet. 
 
-
 Accepts any type of bullet.
 ---
 ### [`bool`](https://docs.godotengine.org/en/stable/classes/class_bool.html) <tt>get_is_auto_collected(item_id: [PackedInt64Array](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html))</tt>
 Returns the `auto_collected` property of the item. 
 
-
 Only accepts bullets from [BasicItemKits](https://github.com/PickledCow/STGodot-4/wiki/BasicItemKit).
 ---
 ### [`Vector2`](https://docs.godotengine.org/en/stable/classes/class_vector2.html) <tt>get_position(id: [PackedInt64Array](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html))</tt>
 Returns the `position` property of the bullet. 
-
 
 Accepts any type of bullet.
 ---
@@ -97,7 +86,6 @@ Accepts any type of bullet.
 ---
 ### `void` <tt>magnet_all(item_kit: [BasicItemKit](https://github.com/PickledCow/STGodot-4/wiki/BasicItemKit), target_node: [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html))</tt>
 Marks all currently active items as "magneted" to the provided target node.
-
 
 Only accepts [BasicItemKits](https://github.com/PickledCow/STGodot-4/wiki/BasicItemKit).
 ---
@@ -107,12 +95,10 @@ Sets the given BulletsEnvironment as the current active one.
 ### `void` <tt>set_damage(id: [PackedInt64Array](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html), damage: [float](https://docs.godotengine.org/en/stable/classes/class_float.html))</tt>
 Sets the `damage` property of the bullet to the provided value.
 
-
 Accepts any type of bullet.
 ---
 ### `void` <tt>set_position(id: [PackedInt64Array](https://docs.godotengine.org/en/stable/classes/class_packedint64array.html), position: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html))</tt>
 Sets the `damage` property of the bullet to the provided value.
-
 
 Accepts any type of bullet.
 ---
