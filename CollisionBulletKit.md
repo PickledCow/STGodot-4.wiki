@@ -1,4 +1,4 @@
-### **Inherits:** [CollisionBulletKit](https://github.com/PickledCow/STGodot-4/wiki/CollisionBulletKit) < [BulletKit](https://github.com/PickledCow/STGodot-4/wiki/BulletKit) < [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
+### **Inherits:** [BulletKit](https://github.com/PickledCow/STGodot-4/wiki/BulletKit) < [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
 **Abstract base class for defining shared properties of bullets with collision in a bullet pool.**
 ## Description
 CollisionBulletKits extend off BulletKit adding on playfield data.
