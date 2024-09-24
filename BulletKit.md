@@ -19,6 +19,6 @@ The [Material](https://docs.godotengine.org/en/stable/classes/class_material.htm
 The spritesheet that bullets in this kit use.
 ### [`float`](https://docs.godotengine.org/en/stable/classes/class_float.html) `texture_width`
 The width of the spritesheet. Make sure to set this value or else you will not be able to see any bullets.
-### [`float`](https://docs.godotengine.org/en/stable/classes/class_float.html)  `time_scale`
+### [`float`](https://docs.godotengine.org/en/stable/classes/class_float.html) `time_scale`
 The speed multiplier at which the BulletKit operates at. For example, if set to `2.0` the bullets will move twice as fast.
                         This value is independent between kits so if you want all kits to have the same time scale you must set it for all kits.
