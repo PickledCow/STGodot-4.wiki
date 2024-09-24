@@ -114,6 +114,7 @@ Accepts any type of bullet.
 
 ---
 ### [`int`](https://docs.godotengine.org/en/stable/classes/class_int.html) <tt>get_total_active_bullets()</tt>  
+Returns the total number of bullets on-screen across all kits.
 
 
 ---
