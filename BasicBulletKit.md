@@ -37,4 +37,4 @@ The speed multiplier at which the BulletKit operates at. For example, if set to 
 This value is independent between kits so if you want all kits to have the same time scale you must set it for all kits.
 ### [`Rect2`](https://docs.godotengine.org/en/stable/classes/class_rect2.html) `warp_rect`
 The [Rect2](https://docs.godotengine.org/en/stable/classes/class_rect2.html) at which bullets wrap around to the other side if set to do so.
-The [Rect2](https://docs.godotengine.org/en/stable/classes/class_rect2.html) should generally be slightly bigger than the visible playfield but no larger than `[active_rect](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit#rect2-active_rect)` or bullets may be deleted before getting the chance to wrap around.
+The [Rect2](https://docs.godotengine.org/en/stable/classes/class_rect2.html) should generally be slightly bigger than the visible playfield but no larger than [active_rect](https://github.com/PickledCow/STGodot-4/wiki/BasicBulletKit#rect2-active_rect) or bullets may be deleted before getting the chance to wrap around.
