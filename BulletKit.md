@@ -1,5 +1,5 @@
 ### **Inherits:** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
-### **Inherited by: [BasicParticleKit](https://github.com/PickledCow/STGodot-4/wiki/BasicParticleKit), [CollisionBulletKit](https://github.com/PickledCow/STGodot-4/wiki/CollisionBulletKit)**
+### **Inherited By: [BasicParticleKit](https://github.com/PickledCow/STGodot-4/wiki/BasicParticleKit), [CollisionBulletKit](https://github.com/PickledCow/STGodot-4/wiki/CollisionBulletKit)**
 **Abstract base class for defining shared properties of bullets in a bullet pool.**
 ## Description
 A BulletKit is a description of bullets to exist in a pool. The base BulletKit has properties that are shared with all types of bullets which ends up being mainly just rendering. Internally, each type of BulletKit has a BulletPool that controls the behaviour of the bullets in the pool but this is not exposed to Godot.
