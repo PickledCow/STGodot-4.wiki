@@ -1,5 +1,4 @@
 ### **Inherits:** [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html)
-### **Inherited By: **
 **An interface between Godot and the STGodot GDExtension module.**
 ## Description
 An interface between Godot and the STGodot GDExtension module. BulletInterface exposes methods for creating, manipulating, and interacting with bullets.
