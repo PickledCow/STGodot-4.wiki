@@ -70,7 +70,7 @@ Only accepts [BasicBulletKits](https://github.com/PickledCow/STGodot-4/wiki/Basi
 
 ---
 ### [`Node`](https://docs.godotengine.org/en/stable/classes/class_node.html) <tt>get_bullets_environment()</tt>  
-Returns the current active BulletsEnvironment Node.
+Returns the current active BulletEnvironment Node.
 
 
 ---
@@ -104,7 +104,7 @@ Only accepts [BasicItemKits](https://github.com/PickledCow/STGodot-4/wiki/BasicI
 
 ---
 ### `void` <tt>mount(bullets_environment: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html))</tt>  
-Sets the given BulletsEnvironment as the current active one.
+Sets the given BulletEnvironment as the current active one.
 
 
 ---
@@ -121,7 +121,7 @@ Accepts any type of bullet.
 
 ---
 ### `void` <tt>unmount(_unnamed_arg0: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html))</tt>  
-Cleans up the [BulletKits](https://github.com/PickledCow/STGodot-4/wiki/BulletKit) and BulletPools of the provided BulletsEnvironment.
+Cleans up the [BulletKits](https://github.com/PickledCow/STGodot-4/wiki/BulletKit) and BulletPools of the provided BulletEnvironment.
 
 
 ---
